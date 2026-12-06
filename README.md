@@ -6,6 +6,8 @@ Atualmente, concilio trabalho, faculdade e projetos práticos. Estou em busca da
 
 ## Projetos em destaque
 
+[Código-fonte da AP Norte Web Studio](https://github.com/felipe110606/ap-norte-web-studio) · [Site publicado](https://apnorteweb.netlify.app/)
+
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
 | [AP Norte Web Studio](https://apnorteweb.netlify.app/) | Sites acessíveis para comércios locais e portfólio de demonstrações | HTML, CSS, JavaScript |
